@@ -1,6 +1,6 @@
 {
-  "last_sync_at": "2026-12-04 00:11:22",
-  "last_sync_date": "2026-12-04",
+  "last_sync_at": "2026-12-05 05:45:11",
+  "last_sync_date": "2026-12-05",
   "result": "partial",
   "message": "部分数据源不可用（欧盟 EMA/CVMP），其余已更新",
   "added": 0,
@@ -27,11 +27,22 @@
   ],
   "new_items": [],
   "new_recent_count": 0,
-  "duration_sec": 14.0,
+  "duration_sec": 8.8,
   "window_days": 120,
   "today_added": 0,
   "runs_today": 1,
   "history": [
+    {
+      "date": "2026-12-05",
+      "at": "2026-12-05 05:45:11",
+      "result": "partial",
+      "added": 0,
+      "updated": 0,
+      "status_change": 0,
+      "total": 801,
+      "runs": 1,
+      "message": "部分数据源不可用（欧盟 EMA/CVMP），其余已更新"
+    },
     {
       "date": "2026-12-04",
       "at": "2026-12-04 00:11:22",
@@ -167,17 +178,6 @@
     {
       "date": "2026-10-22",
       "at": "2026-10-22 02:19:07",
-      "result": "ok",
-      "added": 0,
-      "updated": 0,
-      "status_change": 0,
-      "total": 582,
-      "runs": 1,
-      "message": "数据源无新增，已是最新"
-    },
-    {
-      "date": "2026-10-17",
-      "at": "2026-10-17 01:45:04",
       "result": "ok",
       "added": 0,
       "updated": 0,
