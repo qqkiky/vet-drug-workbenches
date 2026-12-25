@@ -1,6 +1,38 @@
 {
   "history": [
     {
+      "date": "2026-12-26",
+      "at": "2026-12-26 03:34:16",
+      "result": "ok",
+      "registration_added": 0,
+      "clinical_added": 0,
+      "registration_total": 2372,
+      "clinical_total": 973,
+      "sources": [
+        {
+          "name": "农业农村部公告",
+          "script": "workbench/build_workbench.py",
+          "ok": true,
+          "returncode": 0,
+          "error": ""
+        },
+        {
+          "name": "国家兽药基础数据库临床审批",
+          "script": "workbench/ingest_vdts_clinical.py",
+          "ok": true,
+          "returncode": 0,
+          "error": ""
+        },
+        {
+          "name": "国家兽药基础数据库产品批准文号",
+          "script": "tools/cn_approval_numbers.py",
+          "ok": true,
+          "returncode": 0,
+          "error": ""
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "at": "2026-12-24 03:47:38",
       "result": "ok",
@@ -818,11 +850,11 @@
     }
   ],
   "latest": {
-    "date": "2026-12-24",
-    "started_at": "2026-12-24 03:44:58",
-    "finished_at": "2026-12-24 03:47:38",
+    "date": "2026-12-26",
+    "started_at": "2026-12-26 03:31:00",
+    "finished_at": "2026-12-26 03:34:16",
     "result": "ok",
-    "duration_sec": 159.7,
+    "duration_sec": 196.2,
     "before": {
       "registration_total": 2372,
       "clinical_total": 973,
